@@ -21,8 +21,13 @@ File name	Purpose
 logic_gates.v	Logic-gate RTL
 logic_gates_tb.v	All input combinations and VCD generation
  # Verilog  Program
+<img width="1920" height="1080" alt="basic_gates verilog" src="https://github.com/user-attachments/assets/1407e616-2d90-4d81-a9b4-874419db6d6a" />
 
+
+
+   
 # **Test Bench Program**
+<img width="1920" height="1080" alt="basic_gates tb2" src="https://github.com/user-attachments/assets/92830b45-fa6e-496c-88c8-2424012842b8" />
 
 
 
@@ -78,6 +83,7 @@ Y_NOT = A'
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 Output
 # OUTPUT
+<img width="1920" height="1080" alt="output 2" src="https://github.com/user-attachments/assets/19b398a6-c6fc-4a12-a416-97854bc24010" />
 
 
  
